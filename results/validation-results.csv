@@ -1,0 +1,4 @@
+test_id,test_case,expected,observed,pass_fail,evidence
+T01,Normal input,Accept one complete valid record.,Accepted; no validation errors.,PASS,T01: SAMPLE-0001; validation returned 0 errors.
+T02,Missing or empty input,Reject an empty dataset with a clear error.,Rejected; input contains no records.,PASS,T02: validate_dataset([]) returned: input contains no records
+T03,Constraint violation,Reject a negative sensor value (non-negative assumption).,Rejected; record 1: value must be non-negative,PASS,T03: SAMPLE-0001 with value=-1; validator returned: record 1: value must be non-negative
